@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Giwahweb App</string>
+    <string name="header_title">GIWAHWEB</string>
+    <string name="description_text">WEBSITE CEPAT DAN AMAN</string>
+    <string name="btn_hosting_murah">BELI HOSTING MURAH</string>
+    <string name="btn_domain_murah">CEO DOMAIN MURAH</string>
+    <string name="btn_hosting_semua">BELI HOSTING UNTUK SEMUA</string>
+    <string name="avatar_desc">Avatar Icon</string>
+    <string name="cloud_desc">Cloud Decoration</string>
+    <string name="hello_world">Hello world!</string>
+
+</resources>

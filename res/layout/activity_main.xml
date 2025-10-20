@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_blue"
+    android:padding="16dp" >
+
+    <!-- Header Box Container -->
+    <RelativeLayout
+        android:id="@+id/header_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/header_blue"
+        android:padding="16dp"
+        android:layout_marginBottom="8dp" >
+
+        <!-- Avatar Image -->
+        <ImageView
+            android:id="@+id/avatar_image"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/avatar_desc"
+            android:background="@color/avatar_orange"
+            android:scaleType="centerCrop" />
+
+        <!-- Header Text -->
+        <TextView
+            android:id="@+id/header_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/avatar_image"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="12dp"
+            android:text="@string/header_title"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark" />
+    </RelativeLayout>
+
+    <!-- Description Section -->
+    <TextView
+        android:id="@+id/desc_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header_box"
+        android:text="@string/description_text"
+        android:textSize="12sp"
+        android:textColor="@color/text_white"
+        android:gravity="center"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Separator Line -->
+    <View
+        android:id="@+id/separator"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/desc_text"
+        android:background="@color/text_white"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Orange Button - Hosting Murah -->
+    <Button
+        android:id="@+id/btn_hosting_orange"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/separator"
+        android:text="@string/btn_hosting_murah"
+        android:textColor="@color/text_white"
+        android:textStyle="bold"
+        android:background="@color/button_orange"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        android:textAllCaps="false" />
+
+    <!-- Red Button - Domain Murah -->
+    <Button
+        android:id="@+id/btn_domain_red"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btn_hosting_orange"
+        android:text="@string/btn_domain_murah"
+        android:textColor="@color/text_white"
+        android:textStyle="bold"
+        android:background="@color/button_red"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        android:textAllCaps="false" />
+
+    <!-- Green Button - Hosting Untuk Semua -->
+    <Button
+        android:id="@+id/btn_hosting_green"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btn_domain_red"
+        android:text="@string/btn_hosting_semua"
+        android:textColor="@color/text_white"
+        android:textStyle="bold"
+        android:background="@color/button_green"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"
+        android:textAllCaps="false" />
+
+    <!-- Cloud Decoration Container at Bottom -->
+    <LinearLayout
+        android:id="@+id/cloud_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp" >
+
+        <!-- Cloud Icon 1 -->
+        <ImageView
+            android:id="@+id/cloud_1"
+            android:layout_width="40dp"
+            android:layout_height="24dp"
+            android:layout_marginRight="8dp"
+            android:contentDescription="@string/cloud_desc"
+            android:background="@color/text_white" />
+
+        <!-- Cloud Icon 2 -->
+        <ImageView
+            android:id="@+id/cloud_2"
+            android:layout_width="40dp"
+            android:layout_height="24dp"
+            android:layout_marginRight="8dp"
+            android:contentDescription="@string/cloud_desc"
+            android:background="@color/text_white" />
+
+        <!-- Cloud Icon 3 -->
+        <ImageView
+            android:id="@+id/cloud_3"
+            android:layout_width="56dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/cloud_desc"
+            android:background="@color/text_white" />
+    </LinearLayout>
+
+</RelativeLayout>

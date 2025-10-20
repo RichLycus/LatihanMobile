@@ -1,0 +1,99 @@
+====================================================================
+CARA IMPORT PROYEK ANDROID KE ECLIPSE - GIWAHWEB APP
+====================================================================
+
+LANGKAH-LANGKAH IMPORT:
+
+1. BUKA ECLIPSE IDE
+   - Pastikan Eclipse sudah terinstall dengan ADT (Android Development Tools)
+   - Pastikan Android SDK sudah dikonfigurasi
+
+2. IMPORT PROYEK
+   a. Di Eclipse, klik menu: File → Import...
+   b. Pilih: Android → Existing Android Code Into Workspace
+   c. Klik: Next
+
+3. BROWSE KE FOLDER PROYEK
+   a. Klik tombol "Browse..."
+   b. Navigasi ke folder "android-project" ini
+   c. Pastikan checkbox "Copy projects into workspace" TIDAK dicentang
+   d. Klik: Finish
+
+4. TUNGGU ECLIPSE BUILD PROYEK
+   - Eclipse akan otomatis generate file R.java di folder gen/
+   - Tunggu hingga proses selesai (lihat di panel bawah)
+
+5. JIKA ADA ERROR "R cannot be resolved":
+   a. Klik kanan pada proyek "GiwahwebApp"
+   b. Pilih: Android Tools → Fix Project Properties
+   c. Kemudian: Project → Clean...
+   d. Pilih proyek dan klik OK
+
+6. SET ANDROID TARGET (jika perlu):
+   a. Klik kanan proyek → Properties
+   b. Pilih: Android
+   c. Centang salah satu Android API level yang terinstall
+   d. Klik: Apply and Close
+
+7. RUN APLIKASI
+   a. Klik kanan proyek → Run As → Android Application
+   b. Pilih emulator atau device yang sudah terhubung
+   c. Aplikasi akan diinstall dan berjalan
+
+====================================================================
+TROUBLESHOOTING UMUM:
+====================================================================
+
+❌ ERROR: "Android SDK not found"
+✅ SOLUSI: 
+   - Window → Preferences → Android
+   - Set "SDK Location" ke folder Android SDK Anda
+
+❌ ERROR: "Target Android API not found"
+✅ SOLUSI:
+   - Edit file "project.properties"
+   - Ubah "target=android-29" ke API yang terinstall (misal: android-23)
+
+❌ ERROR: "R.java not generated"
+✅ SOLUSI:
+   - Pastikan tidak ada error di file XML (res/layout, res/values)
+   - Project → Clean... → pilih proyek → OK
+   - Klik kanan proyek → Android Tools → Fix Project Properties
+
+❌ ERROR: "java.lang.ClassNotFoundException: MainActivity"
+✅ SOLUSI:
+   - Periksa AndroidManifest.xml, pastikan package name benar
+   - Clean and rebuild project
+
+====================================================================
+STRUKTUR PROYEK:
+====================================================================
+
+android-project/
+├── AndroidManifest.xml       ← Manifest aplikasi
+├── project.properties         ← Target Android API
+├── .project                   ← Eclipse project config
+├── .classpath                 ← Eclipse classpath
+│
+├── src/                       ← Source code Java
+│   └── com/giwahweb/app/
+│       └── MainActivity.java  ← Activity utama
+│
+├── res/                       ← Resources
+│   ├── layout/
+│   │   └── activity_main.xml  ← Layout UI GIWAHWEB
+│   ├── values/
+│   │   ├── strings.xml        ← String resources
+│   │   └── colors.xml         ← Color palette
+│   ├── drawable/              ← Gambar dan icon
+│   └── mipmap/                ← Icon launcher
+│
+├── gen/                       ← Auto-generated (R.java)
+├── bin/                       ← Compiled files (APK)
+└── assets/                    ← Asset files
+
+====================================================================
+
+Untuk detail lengkap, baca file README.md
+
+Selamat coding! 🚀

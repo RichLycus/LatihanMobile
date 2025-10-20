@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background Colors -->
+    <color name="background_blue">#87CEEB</color>
+    <color name="header_blue">#B0E0E6</color>
+    
+    <!-- Button Colors -->
+    <color name="button_orange">#FF6F3C</color>
+    <color name="button_red">#E63946</color>
+    <color name="button_green">#52B788</color>
+    
+    <!-- Text Colors -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_dark">#2C3E50</color>
+    
+    <!-- Avatar Colors -->
+    <color name="avatar_orange">#FFA726</color>
+    <color name="avatar_yellow">#FFEB3B</color>
+
+</resources>

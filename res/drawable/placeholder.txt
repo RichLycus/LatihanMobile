@@ -1,0 +1,5 @@
+# Folder untuk menyimpan gambar dan drawable resources
+# Tambahkan file gambar seperti:
+# - avatar.png (untuk header avatar)
+# - cloud_icon.png (untuk dekorasi awan)
+# - background.png (jika perlu custom background)
